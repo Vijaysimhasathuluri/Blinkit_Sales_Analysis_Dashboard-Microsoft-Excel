@@ -83,6 +83,7 @@ The following activities were performed:
 ## 📊 Exploratory Data Analysis and Visualizations
 
 The dashboard contains the following visualizations:
+![Dashboard overview](icons/Screenshot 2026-12-04 112421.jpg)
 
 ### 1. Total Sales by Fat Content
 - Visualization: Donut Chart
